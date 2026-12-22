@@ -451,9 +451,18 @@ h1, h2 {
 
   .site-nav__item:hover .site-nav__submenu { display: block; }
 
-  .site-nav__brand-text--long { display: none; }
-  .site-nav__brand-text--short { display: inline; }
-  .site-nav__brand { font-size: var(--text-sm); }
+  .site-nav__inner { padding: 0 var(--space-1); }
+
+  .site-nav__logo { height: 36px; }
+
+  .site-nav__brand {
+    gap: var(--space-1);
+    font-size: var(--text-sm);
+    min-width: 0;
+  }
+
+  .site-nav__brand-text--long { display: inline; }
+  .site-nav__brand-text--short { display: none; }
 
   .ledger-grid { grid-template-columns: repeat(2, 1fr); }
 
@@ -462,6 +471,10 @@ h1, h2 {
   }
 
   .contact__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 400px) {
+  .site-nav__brand { font-size: var(--text-xs); }
 }
 
 @media (prefers-reduced-motion: reduce) {
