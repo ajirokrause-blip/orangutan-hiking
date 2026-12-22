@@ -173,7 +173,7 @@ svg#mapSvg {
     align-items: stretch;
     width: 100%;
     height: var(--map-mobile-bar-height);
-    margin: 0 0 var(--map-gap);
+    margin: var(--space-4) 0 var(--map-gap);
     border-radius: var(--radius-sm);
   }
 
